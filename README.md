@@ -66,7 +66,7 @@ The toolkit is organized into the following specialized categories:
 
 2. **Local Copy:**
    ```bash
-   git clone https://github.com/cybersight/OSINT-Toolkit.git
+   git clone https://github.com/Cybersight-Security/OSINT-Toolkit.git
    cd OSINT-Toolkit
    ```
    Then open `index.html` in your browser
